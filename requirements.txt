@@ -1,0 +1,13 @@
+# Desarrollado en Google Colab (Python 3.12, TensorFlow 2.21.0 con GPU).
+tensorflow
+torch
+transformers
+tf-keras-vis    # Grad-CAM
+shap
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+pillow
+kagglehub       # descarga del dataset
